@@ -1,5 +1,5 @@
 {
-  "versionCode": 2,
+  "versionCode": 3,
   "versionName": "1.2 Beta",
   "forceUpdate": true,
   "changelog": "• Storage & read/write permission fixes\n• Virtual OBB compatibility improvements\n• UI refresh & performance stability",
