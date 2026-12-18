@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.1",
   "forceUpdate": true,
   "changelog": "• Storage & read/write permission fixes\n• Virtual OBB compatibility improvements\n• UI refresh & performance stability",
   "arm64Url": "https://github.com/Jagdishvip/Elite-Cloner/releases/download/v1.0/app-arm64-v8a-release.apk",
