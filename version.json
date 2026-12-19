@@ -1,10 +1,10 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3 Beta",
+  "versionCode": 5,
+  "versionName": "1.5 Beta",
   "forceUpdate": true,
-  "changelog": "• Storage & read/write permission fixes\n• Improved app options UI (DEX Inject coming soon)\n• Runtime & manifest cleanup for smoother stability",
-  "arm64Url": "https://github.com/Jagdishvip/Elite-Cloner/releases/download/v1.3-beta/app-arm64-v8a-release.apk",
-  "apkUrl": "https://github.com/Jagdishvip/Elite-Cloner/releases/download/v1.3-beta/app-universal-release.apk",
-  "arm64SizeBytes": 3453505,
-  "apkSizeBytes": 3591331
+  "changelog": "• Animated splash intro with haptic feedback\n• Redesigned curved translucent sidebar with live RAM & storage gauges\n• New Turbo RAM Booster HUD, Settings polish & consistent app icon\n• Storage, OBB & cloning improvements for smoother performance",
+  "arm64Url": "https://github.com/Jagdishvip/Elite-Cloner/releases/download/v1.5-beta/app-arm64-v8a-release.apk",
+  "apkUrl": "https://github.com/Jagdishvip/Elite-Cloner/releases/download/v1.5-beta/app-universal-release.apk",
+  "arm64SizeBytes": 3480738,
+  "apkSizeBytes": 3618596
 }
